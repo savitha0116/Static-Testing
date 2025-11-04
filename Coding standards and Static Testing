@@ -1,0 +1,14 @@
+                  Coding standards
+Coding standards are a set of guidelines, rules, and best practices that developers and testers follow while writing code.
+They ensure that the code is:
+* Consistent : everyone writes code in a similar style
+* Readable: easy for others to understand
+* Maintainable: easy to modify and fix later
+* Reliable: fewer errors or bugs
+
+                Static Testing
+Static Testing is a type of software testing that checks the code, documents, or design without executing the program.
+   Early Detection of Defects :Finds errors at the requirement, design, or coding stage before execution ,reducing cost and effort later.
+   Saves Time : Prevents defects from progressing to later stages, reducing debugging and retesting time.
+   Improved Code Quality : Ensures the code follows coding standards, best practices, and security guidelines.
+   Prevents Major Failures : Detects logical, design, or documentation errors that could cause serious issues during execution.
